@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Arial, Helvetica, sans-serif">
+  <title>Power rail: shared M1 rails between flipped standard-cell rows, and via stack from top-metal stripe down to M1</title>
+  <rect x="0" y="0" width="900" height="430" rx="12" fill="#ffffff"/>
+
+  <!-- ===== Left: top view of rows ===== -->
+  <text x="20" y="28" font-size="14" font-weight="bold" fill="#24292f">Top view — standard cell rows</text>
+
+  <!-- cells -->
+  <g fill="#f4dcc0" stroke="#bc8c58" stroke-width="1">
+    <rect x="70" y="63" width="60" height="64"/><rect x="130" y="63" width="90" height="64"/><rect x="220" y="63" width="50" height="64"/><rect x="270" y="63" width="110" height="64"/>
+    <rect x="70" y="133" width="80" height="64"/><rect x="150" y="133" width="60" height="64"/><rect x="210" y="133" width="100" height="64"/><rect x="310" y="133" width="70" height="64"/>
+    <rect x="70" y="203" width="100" height="64"/><rect x="170" y="203" width="70" height="64"/><rect x="240" y="203" width="60" height="64"/><rect x="300" y="203" width="80" height="64"/>
+  </g>
+
+  <!-- rails (M1) -->
+  <g stroke-width="6">
+    <line x1="60" y1="60" x2="420" y2="60" stroke="#d1242f"/>
+    <line x1="60" y1="130" x2="420" y2="130" stroke="#1f6feb"/>
+    <line x1="60" y1="200" x2="420" y2="200" stroke="#d1242f"/>
+    <line x1="60" y1="270" x2="420" y2="270" stroke="#1f6feb"/>
+  </g>
+
+  <!-- upper stripes crossing rails -->
+  <g stroke-width="12" opacity="0.35">
+    <line x1="345" y1="45" x2="345" y2="285" stroke="#d1242f"/>
+    <line x1="372" y1="45" x2="372" y2="285" stroke="#1f6feb"/>
+  </g>
+  <g fill="#24292f">
+    <rect x="341" y="56" width="8" height="8"/><rect x="341" y="196" width="8" height="8"/>
+    <rect x="368" y="126" width="8" height="8"/><rect x="368" y="266" width="8" height="8"/>
+  </g>
+
+  <!-- row orientation labels -->
+  <g font-size="12" fill="#57606a" text-anchor="end">
+    <text x="55" y="99">Row 1</text><text x="55" y="113">(N)</text>
+    <text x="55" y="169">Row 2</text><text x="55" y="183">(FS)</text>
+    <text x="55" y="239">Row 3</text><text x="55" y="253">(N)</text>
+  </g>
+  <g font-size="12" font-weight="bold">
+    <text x="426" y="64" fill="#d1242f">VDD</text>
+    <text x="426" y="134" fill="#1f6feb">VSS</text>
+    <text x="426" y="204" fill="#d1242f">VDD</text>
+    <text x="426" y="274" fill="#1f6feb">VSS</text>
+  </g>
+
+  <!-- notes under rows -->
+  <g font-size="12" fill="#24292f">
+    <text x="20" y="312">• Rail nằm trên M1, chạy ngang theo từng row.</text>
+    <text x="20" y="330">• Cell N: VDD cạnh trên, VSS cạnh dưới; row FS bị lật.</text>
+    <text x="20" y="348">• Row lật xen kẽ → 2 row kề nhau dùng chung 1 rail.</text>
+    <text x="20" y="366">• Ô vuông đen: via stack nối stripe (mờ) xuống rail.</text>
+  </g>
+
+  <!-- ===== Right: cross-section ===== -->
+  <line x1="470" y1="20" x2="470" y2="410" stroke="#d0d7de"/>
+  <text x="490" y="28" font-size="14" font-weight="bold" fill="#24292f">Mặt cắt — via stack: stripe → rail M1</text>
+
+  <!-- layer guide lines and names -->
+  <g stroke="#d0d7de" stroke-dasharray="4 4">
+    <line x1="560" y1="80" x2="880" y2="80"/><line x1="560" y1="140" x2="880" y2="140"/>
+    <line x1="560" y1="200" x2="880" y2="200"/><line x1="560" y1="250" x2="880" y2="250"/>
+    <line x1="560" y1="300" x2="880" y2="300"/>
+  </g>
+  <g font-size="12" fill="#57606a">
+    <text x="490" y="84">M top</text><text x="490" y="144">M n</text>
+    <text x="490" y="190">…</text>
+    <text x="490" y="254">M2</text><text x="490" y="304">M1</text>
+    <text x="490" y="352">Substrate</text>
+  </g>
+  <rect x="560" y="325" width="320" height="40" fill="#eaeef2"/>
+
+  <!-- VDD stack -->
+  <g fill="#d1242f">
+    <rect x="600" y="70" width="90" height="20"/>
+    <rect x="625" y="132" width="40" height="16"/>
+    <rect x="625" y="192" width="40" height="16"/>
+    <rect x="625" y="242" width="40" height="16"/>
+    <rect x="575" y="292" width="140" height="16"/>
+  </g>
+  <g fill="#24292f">
+    <rect x="639" y="90" width="12" height="42"/>
+    <rect x="639" y="148" width="12" height="44"/>
+    <rect x="639" y="208" width="12" height="34"/>
+    <rect x="639" y="258" width="12" height="34"/>
+  </g>
+
+  <!-- VSS stack -->
+  <g fill="#1f6feb">
+    <rect x="750" y="70" width="90" height="20"/>
+    <rect x="775" y="132" width="40" height="16"/>
+    <rect x="775" y="192" width="40" height="16"/>
+    <rect x="775" y="242" width="40" height="16"/>
+    <rect x="725" y="292" width="140" height="16"/>
+  </g>
+  <g fill="#24292f">
+    <rect x="789" y="90" width="12" height="42"/>
+    <rect x="789" y="148" width="12" height="44"/>
+    <rect x="789" y="208" width="12" height="34"/>
+    <rect x="789" y="258" width="12" height="34"/>
+  </g>
+
+  <g font-size="12" fill="#24292f" text-anchor="middle">
+    <text x="645" y="62">VDD stripe</text>
+    <text x="795" y="62">VSS stripe</text>
+    <text x="645" y="388">VDD rail (M1)</text>
+    <text x="795" y="388">VSS rail (M1)</text>
+  </g>
+  <g stroke="#57606a" stroke-width="1">
+    <line x1="645" y1="376" x2="645" y2="310"/>
+    <line x1="795" y1="376" x2="795" y2="310"/>
+  </g>
+  <text x="700" y="412" font-size="12" fill="#57606a" text-anchor="middle">Thanh đen = via giữa hai layer liền kề; mảng màu = landing pad / metal</text>
+</svg>

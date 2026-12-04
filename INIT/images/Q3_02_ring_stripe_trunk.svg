@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Arial, Helvetica, sans-serif">
+  <title>Ring, stripe mesh and trunk: top view of the core corner with vias</title>
+  <defs>
+    <g id="via">
+      <rect x="-6" y="-6" width="12" height="12" fill="#ffffff" stroke="#24292f" stroke-width="1"/>
+      <rect x="-4" y="-4" width="3" height="3" fill="#24292f"/><rect x="1" y="-4" width="3" height="3" fill="#24292f"/>
+      <rect x="-4" y="1" width="3" height="3" fill="#24292f"/><rect x="1" y="1" width="3" height="3" fill="#24292f"/>
+    </g>
+  </defs>
+  <rect x="0" y="0" width="900" height="440" rx="12" fill="#ffffff"/>
+  <text x="20" y="28" font-size="14" font-weight="bold" fill="#24292f">Top view — góc trên-trái của core</text>
+
+  <!-- core background -->
+  <rect x="140" y="50" width="450" height="370" fill="#f6f8fa"/>
+
+  <!-- horizontal stripes (Mn) -->
+  <g stroke-width="10">
+    <line x1="185" y1="180" x2="590" y2="180" stroke="#d1242f"/>
+    <line x1="150" y1="205" x2="590" y2="205" stroke="#1f6feb"/>
+    <line x1="185" y1="300" x2="590" y2="300" stroke="#d1242f"/>
+    <line x1="150" y1="325" x2="590" y2="325" stroke="#1f6feb"/>
+  </g>
+
+  <!-- rings -->
+  <g stroke-width="16">
+    <line x1="142" y1="60" x2="590" y2="60" stroke="#1f6feb"/>
+    <line x1="150" y1="52" x2="150" y2="420" stroke="#1f6feb"/>
+    <line x1="177" y1="95" x2="590" y2="95" stroke="#d1242f"/>
+    <line x1="185" y1="87" x2="185" y2="420" stroke="#d1242f"/>
+  </g>
+
+  <!-- vertical stripes (Mn+1), drawn on top -->
+  <g stroke-width="10" opacity="0.92">
+    <line x1="320" y1="95" x2="320" y2="420" stroke="#d1242f"/>
+    <line x1="345" y1="60" x2="345" y2="420" stroke="#1f6feb"/>
+    <line x1="470" y1="95" x2="470" y2="420" stroke="#d1242f"/>
+    <line x1="495" y1="60" x2="495" y2="420" stroke="#1f6feb"/>
+  </g>
+
+  <!-- trunks -->
+  <g stroke-width="18">
+    <line x1="70" y1="250" x2="185" y2="250" stroke="#d1242f"/>
+    <line x1="70" y1="370" x2="150" y2="370" stroke="#1f6feb"/>
+  </g>
+  <g font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">
+    <rect x="10" y="230" width="60" height="40" rx="4" fill="#d1242f"/><text x="40" y="248">VDD</text><text x="40" y="262">pad</text>
+    <rect x="10" y="350" width="60" height="40" rx="4" fill="#1f6feb"/><text x="40" y="368">VSS</text><text x="40" y="382">pad</text>
+  </g>
+
+  <!-- vias: VDD -->
+  <use href="#via" x="320" y="180"/><use href="#via" x="470" y="180"/>
+  <use href="#via" x="320" y="300"/><use href="#via" x="470" y="300"/>
+  <use href="#via" x="320" y="95"/><use href="#via" x="470" y="95"/>
+  <use href="#via" x="185" y="180"/><use href="#via" x="185" y="300"/>
+  <use href="#via" x="185" y="250"/>
+  <!-- vias: VSS -->
+  <use href="#via" x="345" y="205"/><use href="#via" x="495" y="205"/>
+  <use href="#via" x="345" y="325"/><use href="#via" x="495" y="325"/>
+  <use href="#via" x="345" y="60"/><use href="#via" x="495" y="60"/>
+  <use href="#via" x="150" y="205"/><use href="#via" x="150" y="325"/>
+  <use href="#via" x="150" y="370"/>
+
+  <!-- different-net crossing -->
+  <circle cx="320" cy="205" r="13" fill="none" stroke="#24292f" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="333" y1="212" x2="400" y2="250" stroke="#57606a" stroke-width="1"/>
+  <rect x="398" y="240" width="150" height="22" rx="4" fill="#ffffff" stroke="#8c959f"/>
+  <text x="473" y="255" font-size="12" text-anchor="middle" fill="#24292f">khác net → không via</text>
+
+  <!-- callouts -->
+  <g font-size="12" fill="#24292f">
+    <text x="78" y="232">Trunk</text>
+    <text x="200" y="76">Ring VSS</text>
+    <text x="200" y="118">Ring VDD</text>
+  </g>
+
+  <!-- explanation panel -->
+  <g font-size="13" fill="#24292f">
+    <rect x="615" y="50" width="270" height="370" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+    <rect x="630" y="70" width="28" height="16" fill="#1f6feb"/><rect x="630" y="90" width="28" height="16" fill="#d1242f"/>
+    <text x="668" y="83">Ring VSS (ngoài) / VDD (trong)</text>
+    <text x="668" y="103">bao quanh core</text>
+
+    <rect x="630" y="130" width="28" height="10" fill="#d1242f"/>
+    <text x="668" y="140">Horizontal stripe — layer Mn</text>
+
+    <rect x="639" y="158" width="10" height="28" fill="#1f6feb"/>
+    <text x="668" y="170">Vertical stripe — layer Mn+1</text>
+    <text x="668" y="186">(layer trên, đi dọc)</text>
+
+    <use href="#via" x="644" y="212"/>
+    <text x="668" y="216">Via array tại giao điểm</text>
+    <text x="668" y="232">CÙNG net (VDD–VDD,</text>
+    <text x="668" y="248">VSS–VSS) và stripe–ring</text>
+
+    <circle cx="644" cy="276" r="9" fill="none" stroke="#24292f" stroke-dasharray="3 3"/>
+    <text x="668" y="280">Khác net: không đặt via</text>
+
+    <rect x="630" y="300" width="28" height="18" fill="#d1242f"/>
+    <text x="668" y="314">Trunk: nối pad vào ring</text>
+
+    <text x="630" y="352" font-weight="bold">Ring + stripe ngang + stripe dọc</text>
+    <text x="630" y="370" font-weight="bold">nối qua via → PG mesh</text>
+    <text x="630" y="400" font-size="12" fill="#57606a">Mn, Mn+1: hai metal layer liền kề</text>
+  </g>
+</svg>
