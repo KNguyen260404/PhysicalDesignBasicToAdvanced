@@ -9,6 +9,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 <!-- AUTO:BRANCHES:START -->
 | Nhánh | Commit gần nhất | Người commit | Nội dung | Số commit (so với main) |
 |---|---|---|---|---|
+| [`AnhNguyen_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/AnhNguyen_VKU) | 2026-12-04 22:35 | KNguyen260404 | Add member Nguyen Quoc Anh (VKU) | 1 |
 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-04 21:28 | KNguyen260404 | Clone with plain git in Daily log workflow | 2 |
 <!-- AUTO:BRANCHES:END -->
 
@@ -19,6 +20,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 
 | Giờ | Nhánh | Người commit | Nội dung | Commit |
 |---|---|---|---|---|
+| 22:35 | [`AnhNguyen_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/AnhNguyen_VKU) | KNguyen260404 | Add member Nguyen Quoc Anh (VKU) | [`b4841c8`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/b4841c8969dfc6ce6f9c5c3f8dc0d0f9cf4d046217adb25bfd6b30f2a0fea368) |
 | 21:28 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Clone with plain git in Daily log workflow | [`b2cc4f4`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/b2cc4f42cd250b3a008df51021958cfbefb6dc99b4701d5e6430d4b684b0f9a4) |
 | 21:22 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Add Daily log workflow trigger | [`b21a841`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/b21a8419937a4f867e3e67578ee05b475f918392f9f6985163371da718ee265c) |
 <!-- AUTO:LOG:END -->
