@@ -10,7 +10,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 | Nhánh | Commit gần nhất | Người commit | Nội dung | Số commit (so với main) |
 |---|---|---|---|---|
 | [`AnhNguyen_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/AnhNguyen_VKU) | 2026-12-04 22:35 | KNguyen260404 | Add member Nguyen Quoc Anh (VKU) | 1 |
-| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-05 02:00 | Vo Hoang Khoi Nguyen | Update Q2_INIT_Step_FC_Innovus.md | 5 |
+| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-05 02:17 | KNguyen260404 | Add INIT/Q3: PG (power/ground) planning for FC and Innovus | 6 |
 <!-- AUTO:BRANCHES:END -->
 
 ## Nhật ký push theo ngày (30 ngày gần nhất, giờ Việt Nam)
@@ -20,6 +20,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 
 | Giờ | Nhánh | Người commit | Nội dung | Commit |
 |---|---|---|---|---|
+| 02:17 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Add INIT/Q3: PG (power/ground) planning for FC and Innovus | [`fe856d2`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/fe856d2a284d8920700cf3e4349fe59590f327cf7147352197d9343150186bb0) |
 | 02:00 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | Vo Hoang Khoi Nguyen | Update Q2_INIT_Step_FC_Innovus.md | [`00523e1`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/00523e1ea131bdf6a6b128de943dece71c8dbc17e974e589669a8c1996475a28) |
 | 01:45 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Add INIT/Q2: what the INIT step is (FC and Innovus) | [`9b2cb53`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/9b2cb5367aab8ec82a9b2184977207efea1bce6095255270606d259c71cb40a6) |
 | 01:06 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Add INIT/Q1: PnR input/output files for FC and Innovus | [`c8cd53e`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/c8cd53e3fe5a961658e72efbf002bd52744989710671586a2fafb1412035b4e7) |
