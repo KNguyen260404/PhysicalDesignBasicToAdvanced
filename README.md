@@ -10,13 +10,19 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 | Nhánh | Commit gần nhất | Người commit | Nội dung | Số commit (so với main) |
 |---|---|---|---|---|
 | [`AnhNguyen_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/AnhNguyen_VKU) | 2026-12-04 22:35 | KNguyen260404 | Add member Nguyen Quoc Anh (VKU) | 1 |
-| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-04 21:28 | KNguyen260404 | Clone with plain git in Daily log workflow | 2 |
+| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-05 01:06 | KNguyen260404 | Add INIT/Q1: PnR input/output files for FC and Innovus | 3 |
 <!-- AUTO:BRANCHES:END -->
 
 ## Nhật ký push theo ngày (30 ngày gần nhất, giờ Việt Nam)
 
 <!-- AUTO:LOG:START -->
-### 2026-12-04 (Hôm nay)
+### 2026-12-05 (Hôm nay)
+
+| Giờ | Nhánh | Người commit | Nội dung | Commit |
+|---|---|---|---|---|
+| 01:06 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Add INIT/Q1: PnR input/output files for FC and Innovus | [`c8cd53e`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/c8cd53e3fe5a961658e72efbf002bd52744989710671586a2fafb1412035b4e7) |
+
+### 2026-12-04
 
 | Giờ | Nhánh | Người commit | Nội dung | Commit |
 |---|---|---|---|---|
