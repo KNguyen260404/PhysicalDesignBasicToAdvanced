@@ -27,7 +27,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 
 ## Cách tham gia
 
-1. **Admin chạy `ADD_MEMBER`**: tab **Actions → ADD_MEMBER → Run workflow**, điền link GitHub, họ và tên, tổ chức. Nhánh `TenHo_ToChuc` (ví dụ `NguyenVo_QG`) được tạo tự động, có sẵn các thư mục Floorplan, CTS, STA, ... (rỗng) và README chào mừng.
+1. **Liên hệ ADMIN** ([KNguyen260404](https://github.com/KNguyen260404)) và gửi link GitHub, họ và tên, tổ chức (công ty hoặc trường) của bạn. Admin sẽ tạo nhánh `TenHo_ToChuc` cho bạn (ví dụ `NguyenVo_QG`), có sẵn các thư mục Floorplan, CTS, STA, ... (rỗng) và README chào mừng.
 2. Admin mời bạn làm collaborator (Settings → Collaborators), bạn chấp nhận lời mời qua email.
 3. Clone repo và chuyển sang nhánh của bạn:
 
