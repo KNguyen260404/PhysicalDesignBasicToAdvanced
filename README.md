@@ -10,7 +10,7 @@ Ghi chú Physical Design từ cơ bản đến nâng cao, tập trung vào tool 
 | 2 | [SDC](SDC/README_SDC.md) | Timing constraints: clock, IO delay, exception |
 | 3 | [Synthesis](Synthesis/README_SYNTHESIS.md) | RTL → gate-level netlist |
 | 4 | [LowPower](LowPower/README_LOWPOWER.md) | UPF, power domain, isolation, level shifter |
-| 5 | [INIT](INIT/) | Đọc data vào tool (lib, netlist, SDC, UPF, DEF) và check lỗi khi đọc. Q&A: [Q1](INIT/Q1_Inputs%26Outputs_FC_Innovus.md) · [Q2](INIT/Q2_INIT_Step_FC_Innovus.md) · [Q3](INIT/Q3_PG_Power_Ground_FC_Innovus.md) |
+| 5 | [INIT](INIT/) | Đọc data vào tool (lib, netlist, SDC, UPF, DEF) và check lỗi khi đọc. |
 | 6 | [Floorplan](Floorplan/README_FLOORPLAN.md) | Die/core, macro, pin, blockage |
 | 7 | [PowerPlan](PowerPlan/README_POWERPLAN.md) | Ring, mesh, rail, PG connectivity |
 | 8 | [Placement](Placement/README_PLACEMENT.md) | Đặt cell, tối ưu timing / congestion |
