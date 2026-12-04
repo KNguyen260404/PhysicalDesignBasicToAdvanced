@@ -22,18 +22,19 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-          fetch-depth: 0
-
-      - name: Fetch all branches
-        run: git fetch origin '+refs/heads/*:refs/remotes/origin/*' --prune
+      # The repo uses SHA-256 object format, which actions/checkout cannot fetch,
+      # so clone with plain git (it detects the format itself).
+      - name: Clone main with all branches
+        env:
+          TOKEN: ${{ github.token }}
+        run: git clone --branch main "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
 
       - name: Regenerate README sections
+        working-directory: repo
         run: python3 .github/scripts/update_daily_log.py
 
       - name: Commit and push to main
+        working-directory: repo
         run: |
           if git diff --quiet; then echo "Nothing to update"; exit 0; fi
           git config user.name "github-actions[bot]"
