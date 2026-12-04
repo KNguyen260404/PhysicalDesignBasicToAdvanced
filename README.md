@@ -10,7 +10,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 | Nhánh | Commit gần nhất | Người commit | Nội dung | Số commit (so với main) |
 |---|---|---|---|---|
 | [`AnhNguyen_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/AnhNguyen_VKU) | 2026-12-04 22:35 | KNguyen260404 | Add member Nguyen Quoc Anh (VKU) | 1 |
-| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-05 02:33 | KNguyen260404 | README: add INIT folder to the flow table | 8 |
+| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-05 02:33 | Vo Hoang Khoi Nguyen | Update README.md | 9 |
 <!-- AUTO:BRANCHES:END -->
 
 ## Nhật ký push theo ngày (30 ngày gần nhất, giờ Việt Nam)
@@ -20,6 +20,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 
 | Giờ | Nhánh | Người commit | Nội dung | Commit |
 |---|---|---|---|---|
+| 02:33 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | Vo Hoang Khoi Nguyen | Update README.md | [`938dec4`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/938dec429ec4eb66ba39917b6fcb966274655d7e3ca017b8539223957e8d3b76) |
 | 02:33 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | README: add INIT folder to the flow table | [`b15e336`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/b15e33649e3394c3cf02ffc98fa6f28192d822f2d7a7fefe140f9252a2fdfbc2) |
 | 02:29 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | Vo Hoang Khoi Nguyen | Update Q3_PG_Power_Ground_FC_Innovus.md | [`016aae7`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/016aae71adbc1d88067cc23928487bff1aaa59d3a40a06bd6ff2981442f49bbb) |
 | 02:17 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Add INIT/Q3: PG (power/ground) planning for FC and Innovus | [`fe856d2`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/fe856d2a284d8920700cf3e4349fe59590f327cf7147352197d9343150186bb0) |
