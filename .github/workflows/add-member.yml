@@ -1,0 +1,91 @@
+# ADD_MEMBER: admin fills in a form (Actions -> ADD_MEMBER -> Run workflow) and the
+# member's branch is created with empty template folders and a welcome README.
+name: ADD_MEMBER
+
+on:
+  workflow_dispatch:
+    inputs:
+      github_link:
+        description: "Link GitHub của thành viên (vd: https://github.com/KNguyen260404)"
+        required: true
+        type: string
+      full_name:
+        description: "Họ và tên, họ trước tên sau (vd: Võ Hoàng Khôi Nguyên)"
+        required: true
+        type: string
+      organization:
+        description: "Tổ chức: công ty hoặc trường (vd: QG)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-log
+  cancel-in-progress: false
+
+jobs:
+  add-member:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Only the repo owner can add members
+        if: github.actor != github.repository_owner
+        run: |
+          echo "::error::Chỉ admin (${{ github.repository_owner }}) mới được chạy ADD_MEMBER."
+          exit 1
+
+      - name: Check the GitHub account exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_LINK: ${{ inputs.github_link }}
+        run: |
+          user=$(echo "$GITHUB_LINK" | sed -E 's#^(https?://)?(www\.)?(github\.com/)?@?##; s#/+$##')
+          gh api "users/$user" --jq '.login' || { echo "::error::Không tìm thấy tài khoản GitHub '$user'"; exit 1; }
+
+      # SHA-256 repository: clone with plain git (actions/checkout cannot fetch it).
+      - name: Clone main
+        env:
+          TOKEN: ${{ github.token }}
+        run: git clone --branch main "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
+
+      - name: Create member branch
+        id: add
+        working-directory: repo
+        env:
+          GITHUB_LINK: ${{ inputs.github_link }}
+          FULL_NAME: ${{ inputs.full_name }}
+          ORGANIZATION: ${{ inputs.organization }}
+          TEMPLATE_BRANCH: NguyenVo_QG
+        run: |
+          git config user.name "${GITHUB_ACTOR}"
+          git config user.email "${GITHUB_ACTOR}@users.noreply.github.com"
+          python3 .github/scripts/add_member.py
+
+      # Pushes made with GITHUB_TOKEN do not start other workflows, so refresh the log here.
+      - name: Update daily log on main
+        working-directory: repo
+        run: |
+          git checkout -q main
+          git fetch -q origin '+refs/heads/*:refs/remotes/origin/*' --prune
+          python3 .github/scripts/update_daily_log.py
+          if git diff --quiet; then exit 0; fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -qam "Update daily log"
+          git push origin HEAD:main
+
+      - name: Summary
+        env:
+          BRANCH: ${{ steps.add.outputs.branch }}
+          MEMBER: ${{ steps.add.outputs.user }}
+          FULL_NAME: ${{ inputs.full_name }}
+          ORGANIZATION: ${{ inputs.organization }}
+        run: |
+          {
+            echo "### Đã tạo nhánh \`$BRANCH\`"
+            echo ""
+            echo "- Thành viên: $FULL_NAME ($ORGANIZATION) — https://github.com/$MEMBER"
+            echo "- Nhánh: https://github.com/$GITHUB_REPOSITORY/tree/$BRANCH"
+            echo "- Còn lại: mời **$MEMBER** làm collaborator tại https://github.com/$GITHUB_REPOSITORY/settings/access"
+          } >> "$GITHUB_STEP_SUMMARY"

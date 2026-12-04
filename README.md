@@ -25,17 +25,17 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 
 ## Cách tham gia
 
-1. Chủ repo thêm bạn làm collaborator (Settings → Collaborators), bạn chấp nhận lời mời qua email.
-2. Clone repo và tạo nhánh của bạn, đặt tên theo dạng `TenHo_CongTy` (ví dụ `NguyenVo_QG`):
+1. **Admin chạy `ADD_MEMBER`**: tab **Actions → ADD_MEMBER → Run workflow**, điền link GitHub, họ và tên, tổ chức. Nhánh `TenHo_ToChuc` (ví dụ `NguyenVo_QG`) được tạo tự động, có sẵn các thư mục Floorplan, CTS, STA, ... (rỗng) và README chào mừng.
+2. Admin mời bạn làm collaborator (Settings → Collaborators), bạn chấp nhận lời mời qua email.
+3. Clone repo và chuyển sang nhánh của bạn:
 
    ```bash
    git clone https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced
    cd PhysicalDesignBasicToAdvanced
-   git checkout -b TenHo_CongTy
-   git push -u origin TenHo_CongTy
+   git checkout TenHo_ToChuc
    ```
 
-3. Làm việc và push lên **nhánh của bạn**. Muốn dùng sẵn cấu trúc thư mục (Floorplan, CTS, STA, ...) thì tạo nhánh từ `NguyenVo_QG` thay vì `main`.
-4. **Không push trực tiếp lên `main`**: phần bảng và nhật ký trong file này sẽ bị bot ghi đè.
+4. Làm việc và push lên **nhánh của bạn**.
+5. **Không push trực tiếp lên `main`**: phần bảng và nhật ký trong file này sẽ bị bot ghi đè.
 
 > Nhật ký liệt kê các commit có trên nhánh thành viên mà chưa có trên `main`, theo ngày tạo commit.
