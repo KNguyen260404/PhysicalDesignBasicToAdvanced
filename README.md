@@ -11,7 +11,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 |---|---|---|---|---|
 | [`AnhNguyen_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/AnhNguyen_VKU) | 2026-12-04 22:35 | KNguyen260404 | Add member Nguyen Quoc Anh (VKU) | 1 |
 | [`DucNgo_SVC`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/DucNgo_SVC) | 2026-12-05 09:31 | KNguyen260404 | Add member Ngo Minh Duc (SVC) | 1 |
-| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-05 02:34 | Vo Hoang Khoi Nguyen | Update Q3_PG_Power_Ground_FC_Innovus.md | 10 |
+| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-05 23:48 | KNguyen260404 | Add Floorplan/README_FLOORPLAN_QUESTIONS.md: 30 floorplan study questions | 11 |
 | [`ThangDo_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/ThangDo_VKU) | 2026-12-05 10:32 | ChiThang12 | ADD PRJ + REPORT | 2 |
 <!-- AUTO:BRANCHES:END -->
 
@@ -22,6 +22,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 
 | Giờ | Nhánh | Người commit | Nội dung | Commit |
 |---|---|---|---|---|
+| 23:48 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Add Floorplan/README_FLOORPLAN_QUESTIONS.md: 30 floorplan study questions | [`e2bca6c`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/e2bca6c68b677bf41b0cfe0d3d55d098febf934cae257f890932e3dd99241823) |
 | 10:32 | [`ThangDo_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/ThangDo_VKU) | ChiThang12 | ADD PRJ + REPORT | [`dcb643b`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/dcb643b4fb998fb88e3c6fabe4a07d1f6d8aef5574fe836c053de9a8dfd6b774) |
 | 09:46 | [`ThangDo_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/ThangDo_VKU) | KNguyen260404 | Add member Do Tran Chi Thang (VKU) | [`50c8e43`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/50c8e43a88e5a811a45d9b8b0ebc913e6541f6406738d7ff9792078df68e3054) |
 | 09:31 | [`DucNgo_SVC`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/DucNgo_SVC) | KNguyen260404 | Add member Ngo Minh Duc (SVC) | [`56a2f63`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/56a2f637c8853caaf20380c899f77bd2d1a26f2a8731faf6f2657540093edd2a) |
