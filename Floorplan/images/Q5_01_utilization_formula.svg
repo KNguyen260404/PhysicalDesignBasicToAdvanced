@@ -26,6 +26,7 @@
   <text x="112" y="386" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">MACRO 100×60</text>
   <!-- hard blockage -->
   <rect x="400" y="82" width="60" height="48" fill="url(#hatch)" stroke="#ef6c00" stroke-width="2"/>
+  <rect x="378" y="135" width="104" height="15" fill="#ffffff" stroke="#ef6c00" stroke-width="0.8"/>
   <text x="430" y="146" text-anchor="middle" font-size="10" fill="#bf360c">hard blockage 50×40</text>
   <!-- label -->
   <rect x="230" y="232" width="170" height="40" rx="6" fill="#ffffff" stroke="#8e24aa"/>
