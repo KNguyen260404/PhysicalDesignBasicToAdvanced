@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="rows" width="400" height="14" patternUnits="userSpaceOnUse">
+      <rect width="400" height="14" fill="#ffffff"/>
+      <line x1="0" y1="14" x2="400" y2="14" stroke="#cfd8dc"/>
+    </pattern>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#546e7a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="440" fill="#ffffff"/>
+  <text x="500" y="28" text-anchor="middle" font-size="19" font-weight="bold" fill="#222">Cùng diện tích core, 3 aspect ratio khác nhau</text>
+  <text x="500" y="50" text-anchor="middle" font-size="13" fill="#546e7a">Aspect ratio (AR) = Chiều cao / Chiều rộng (H / W), theo định nghĩa của Innovus floorPlan -r</text>
+
+  <!-- wide -->
+  <text x="180" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#ef6c00">AR = 0.5 (rộng)</text>
+  <rect x="40" y="160" width="280" height="140" fill="url(#rows)" stroke="#1e88e5" stroke-width="2" stroke-dasharray="7 4"/>
+  <line x1="42" y1="148" x2="318" y2="148" stroke="#546e7a" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="180" y="142" text-anchor="middle" font-size="12" fill="#546e7a">W = 2a</text>
+  <line x1="330" y1="162" x2="330" y2="298" stroke="#546e7a" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="336" y="234" font-size="12" fill="#546e7a">H = a</text>
+
+  <!-- square -->
+  <text x="500" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#2e7d32">AR = 1.0 (vuông)</text>
+  <rect x="400" y="130" width="200" height="200" fill="url(#rows)" stroke="#1e88e5" stroke-width="2" stroke-dasharray="7 4"/>
+  <line x1="402" y1="120" x2="598" y2="120" stroke="#546e7a" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="500" y="114" text-anchor="middle" font-size="12" fill="#546e7a">W = 1.41a</text>
+  <line x1="610" y1="132" x2="610" y2="328" stroke="#546e7a" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="616" y="234" font-size="12" fill="#546e7a">H = 1.41a</text>
+
+  <!-- tall -->
+  <text x="790" y="78" text-anchor="middle" font-size="15" font-weight="bold" fill="#6a1b9a">AR = 2.0 (cao)</text>
+  <rect x="720" y="90" width="140" height="280" fill="url(#rows)" stroke="#1e88e5" stroke-width="2" stroke-dasharray="7 4"/>
+  <line x1="870" y1="92" x2="870" y2="368" stroke="#546e7a" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="876" y="234" font-size="12" fill="#546e7a">H = 2a</text>
+  <text x="790" y="386" text-anchor="middle" font-size="12" fill="#546e7a">W = a</text>
+
+  <!-- notes -->
+  <g font-size="12" fill="#37474f" text-anchor="middle">
+    <text x="180" y="330">Innovus: floorPlan -r {0.5 ...}</text>
+    <text x="180" y="348">FC: -side_ratio {2 1} (rộng gấp đôi cao)</text>
+    <text x="180" y="372" fill="#ef6c00">Dây ngang dài, nhiều nhu cầu route NGANG</text>
+    <text x="500" y="352">Innovus: floorPlan -r {1.0 ...}</text>
+    <text x="500" y="370" fill="#2e7d32">Mặc định: cân bằng ngang / dọc,</text>
+    <text x="500" y="388" fill="#2e7d32">density cao nhất cho random logic</text>
+    <text x="790" y="406">Innovus: floorPlan -r {2.0 ...}</text>
+    <text x="790" y="424" fill="#6a1b9a">Dây dọc dài, nhiều nhu cầu route DỌC</text>
+  </g>
+</svg>

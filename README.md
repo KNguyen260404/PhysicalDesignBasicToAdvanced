@@ -11,7 +11,7 @@ Ghi chú Physical Design từ cơ bản đến nâng cao, tập trung vào tool 
 | 3 | [Synthesis](Synthesis/README_SYNTHESIS.md) | RTL → gate-level netlist |
 | 4 | [LowPower](LowPower/README_LOWPOWER.md) | UPF, power domain, isolation, level shifter |
 | 5 | [INIT](INIT/) | Đọc data vào tool (lib, netlist, SDC, UPF, DEF) và check lỗi khi đọc. |
-| 6 | [Floorplan](Floorplan/) | Die/core, macro, pin, blockage — [Q1: Floorplan là gì?](Floorplan/Q1_What_is_Floorplan.md), [Q2: Input / Output](Floorplan/Q2_INPUT_OUTPUT_of_Floorplan.md), [Q3: Die / Core size](Floorplan/Q3_Die_Core_Size.md), [Q4: Site / Row / Track / Pitch](Floorplan/Q4_Site_Row_Track_Pitch.md), [Q5: Utilization](Floorplan/Q5_Utilization.md) |
+| 6 | [Floorplan](Floorplan/) | Die/core, macro, pin, blockage — [Q1: Floorplan là gì?](Floorplan/Q1_What_is_Floorplan.md), [Q2: Input / Output](Floorplan/Q2_INPUT_OUTPUT_of_Floorplan.md), [Q3: Die / Core size](Floorplan/Q3_Die_Core_Size.md), [Q4: Site / Row / Track / Pitch](Floorplan/Q4_Site_Row_Track_Pitch.md), [Q5: Utilization](Floorplan/Q5_Utilization.md), [Q6: Aspect ratio](Floorplan/Q6_Aspect_Ratio.md) |
 | 7 | [PowerPlan](PowerPlan/README_POWERPLAN.md) | Ring, mesh, rail, PG connectivity |
 | 8 | [Placement](Placement/README_PLACEMENT.md) | Đặt cell, tối ưu timing / congestion |
 | 9 | [CTS](CTS/README_CTS.md) | Clock tree, skew, latency, manual CTS |
