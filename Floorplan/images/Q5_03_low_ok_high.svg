@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="low" width="40" height="20" patternUnits="userSpaceOnUse">
+      <rect width="40" height="20" fill="#ffffff"/><line x1="0" y1="20" x2="40" y2="20" stroke="#eeeeee"/>
+      <rect x="4" y="3" width="10" height="14" fill="#ce93d8" stroke="#8e24aa" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="mid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#ffffff"/><line x1="0" y1="20" x2="20" y2="20" stroke="#eeeeee"/>
+      <rect x="2" y="3" width="11" height="14" fill="#ce93d8" stroke="#8e24aa" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="high" width="14" height="20" patternUnits="userSpaceOnUse">
+      <rect width="14" height="20" fill="#ffffff"/><line x1="0" y1="20" x2="14" y2="20" stroke="#eeeeee"/>
+      <rect x="1" y="2" width="12" height="16" fill="#ba68c8" stroke="#6a1b9a" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1000" height="380" fill="#ffffff"/>
+  <text x="500" y="28" text-anchor="middle" font-size="19" font-weight="bold" fill="#222">Cùng một lượng logic, 3 mức utilization</text>
+
+  <!-- low: big core -->
+  <text x="165" y="60" text-anchor="middle" font-size="15" font-weight="bold" fill="#ef6c00">Quá thấp (~40%)</text>
+  <rect x="30" y="72" width="270" height="230" fill="url(#low)" stroke="#1e88e5" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M50,100 L280,280" stroke="#6a1b9a" stroke-width="2" stroke-dasharray="5 3" fill="none"/>
+  <path d="M50,280 L280,100" stroke="#6a1b9a" stroke-width="2" stroke-dasharray="5 3" fill="none"/>
+  <text x="165" y="326" text-anchor="middle" font-size="12" fill="#37474f">Core lớn, cell thưa → dây dài,</text>
+  <text x="165" y="343" text-anchor="middle" font-size="12" fill="#37474f">delay / power tăng, phí diện tích</text>
+
+  <!-- ok -->
+  <text x="500" y="60" text-anchor="middle" font-size="15" font-weight="bold" fill="#2e7d32">Vừa (~60–70%)</text>
+  <rect x="400" y="102" width="200" height="170" fill="url(#mid)" stroke="#1e88e5" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="500" y="326" text-anchor="middle" font-size="12" fill="#37474f">Còn chỗ cho buffer, CTS, hold fix;</text>
+  <text x="500" y="343" text-anchor="middle" font-size="12" fill="#37474f">route được, diện tích hợp lý</text>
+
+  <!-- high: small core with congestion hot spots -->
+  <text x="835" y="60" text-anchor="middle" font-size="15" font-weight="bold" fill="#c62828">Quá cao (~90%)</text>
+  <rect x="760" y="122" width="150" height="130" fill="url(#high)" stroke="#1e88e5" stroke-width="2" stroke-dasharray="6 4"/>
+  <ellipse cx="805" cy="160" rx="32" ry="24" fill="#e53935" fill-opacity="0.45"/>
+  <ellipse cx="870" cy="215" rx="30" ry="22" fill="#e53935" fill-opacity="0.45"/>
+  <text x="835" y="276" text-anchor="middle" font-size="11" font-weight="bold" fill="#c62828">vùng đỏ = congestion</text>
+  <text x="835" y="326" text-anchor="middle" font-size="12" fill="#37474f">Không còn chỗ chèn buffer,</text>
+  <text x="835" y="343" text-anchor="middle" font-size="12" fill="#37474f">nghẽn dây, DRC, khó đóng timing</text>
+</svg>

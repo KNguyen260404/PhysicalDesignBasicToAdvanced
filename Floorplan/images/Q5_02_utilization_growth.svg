@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="1000" height="480" fill="#ffffff"/>
+  <text x="500" y="28" text-anchor="middle" font-size="19" font-weight="bold" fill="#222">Vì sao utilization ban đầu không nên quá cao? Nó tăng dần qua flow</text>
+  <text x="500" y="50" text-anchor="middle" font-size="12" fill="#757575">(số liệu minh họa, mỗi design khác nhau)</text>
+
+  <!-- axis: 0% at y=420, 100% at y=80 -> 3.4 px per % -->
+  <line x1="90" y1="80" x2="90" y2="420" stroke="#9e9e9e"/>
+  <line x1="90" y1="420" x2="700" y2="420" stroke="#9e9e9e"/>
+  <g font-size="11" fill="#757575" text-anchor="end">
+    <text x="84" y="424">0%</text><text x="84" y="339">25%</text><text x="84" y="254">50%</text><text x="84" y="169">75%</text><text x="84" y="84">100%</text>
+  </g>
+  <g stroke="#eeeeee"><line x1="90" y1="335" x2="700" y2="335"/><line x1="90" y1="250" x2="700" y2="250"/><line x1="90" y1="165" x2="700" y2="165"/><line x1="90" y1="80" x2="700" y2="80"/></g>
+  <!-- danger zone -->
+  <rect x="90" y="80" width="610" height="51" fill="#ffebee"/>
+  <text x="695" y="98" text-anchor="end" font-size="11" fill="#c62828">&gt; 85%: rất khó route / đóng timing</text>
+
+  <!-- bars: width 90, x = 120, 240, 360, 480, 600 -->
+  <!-- base std cell 65% = 221px -> y=199 -->
+  <g>
+    <!-- Floorplan -->
+    <rect x="120" y="199" width="90" height="221" fill="#ce93d8"/>
+    <!-- Placement: +5% -->
+    <rect x="240" y="199" width="90" height="221" fill="#ce93d8"/>
+    <rect x="240" y="182" width="90" height="17" fill="#ffb74d"/>
+    <!-- CTS: +3% -->
+    <rect x="360" y="199" width="90" height="221" fill="#ce93d8"/>
+    <rect x="360" y="182" width="90" height="17" fill="#ffb74d"/>
+    <rect x="360" y="172" width="90" height="10" fill="#64b5f6"/>
+    <!-- Route opt / hold: +3% -->
+    <rect x="480" y="199" width="90" height="221" fill="#ce93d8"/>
+    <rect x="480" y="182" width="90" height="17" fill="#ffb74d"/>
+    <rect x="480" y="172" width="90" height="10" fill="#64b5f6"/>
+    <rect x="480" y="162" width="90" height="10" fill="#81c784"/>
+    <!-- Filler / decap fill the rest -->
+    <rect x="600" y="199" width="90" height="221" fill="#ce93d8"/>
+    <rect x="600" y="182" width="90" height="17" fill="#ffb74d"/>
+    <rect x="600" y="172" width="90" height="10" fill="#64b5f6"/>
+    <rect x="600" y="162" width="90" height="10" fill="#81c784"/>
+    <rect x="600" y="80" width="90" height="82" fill="#e0e0e0"/>
+  </g>
+  <g font-size="13" font-weight="bold" fill="#222" text-anchor="middle">
+    <text x="165" y="192">~65%</text><text x="285" y="175">~70%</text><text x="405" y="165">~73%</text><text x="525" y="155">~76%</text>
+    <text x="645" y="124" font-size="11" font-weight="normal" fill="#616161">filler / decap</text>
+    <text x="645" y="138" font-size="11" font-weight="normal" fill="#616161">lấp chỗ trống</text>
+  </g>
+  <g font-size="12" fill="#37474f" text-anchor="middle">
+    <text x="165" y="440">Floorplan</text><text x="165" y="455" font-size="11" fill="#757575">(target ban đầu)</text>
+    <text x="285" y="440">Placement</text><text x="285" y="455" font-size="11" fill="#757575">(place_opt)</text>
+    <text x="405" y="440">CTS</text>
+    <text x="525" y="440">Route opt</text><text x="525" y="455" font-size="11" fill="#757575">(hold fix, ECO)</text>
+    <text x="645" y="440">Chip finish</text>
+  </g>
+
+  <!-- legend / reasons -->
+  <g font-size="13" fill="#222">
+    <text x="730" y="96" font-size="15" font-weight="bold">Phần tăng thêm là gì?</text>
+    <rect x="730" y="110" width="16" height="14" fill="#ce93d8"/><text x="754" y="122">Std cell gốc (từ synthesis)</text>
+    <rect x="730" y="134" width="16" height="14" fill="#ffb74d"/><text x="754" y="146">Buffer / upsize khi tối ưu timing</text>
+    <rect x="730" y="158" width="16" height="14" fill="#64b5f6"/><text x="754" y="170">Clock buffer / inverter (CTS)</text>
+    <rect x="730" y="182" width="16" height="14" fill="#81c784"/><text x="754" y="194">Hold buffer, ECO</text>
+    <rect x="730" y="206" width="16" height="14" fill="#e0e0e0"/><text x="754" y="218">Chỗ trống (route, filler, decap)</text>
+    <text x="730" y="262" font-size="15" font-weight="bold" fill="#c62828">Quá cao (&gt; 75–80% lúc đầu):</text>
+    <text x="740" y="282" font-size="12">• Không còn chỗ chèn buffer, clock cell</text>
+    <text x="740" y="300" font-size="12">• Congestion, DRC, short khi route</text>
+    <text x="740" y="318" font-size="12">• Timing / SI nhảy, khó hội tụ</text>
+    <text x="730" y="356" font-size="15" font-weight="bold" fill="#ef6c00">Quá thấp (&lt; 50%):</text>
+    <text x="740" y="376" font-size="12">• Phí diện tích silicon (tốn tiền)</text>
+    <text x="740" y="394" font-size="12">• Dây dài hơn → delay, power tăng</text>
+    <text x="730" y="432" font-size="13" font-weight="bold" fill="#2e7d32">→ Thường chọn ~60–70% lúc floorplan</text>
+  </g>
+</svg>
