@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="rows" width="420" height="16" patternUnits="userSpaceOnUse">
+      <rect width="420" height="16" fill="#ffffff"/>
+      <line x1="0" y1="16" x2="420" y2="16" stroke="#cfd8dc" stroke-width="1"/>
+    </pattern>
+    <marker id="dot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6">
+      <circle cx="5" cy="5" r="4" fill="#37474f"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="620" fill="#ffffff"/>
+  <text x="500" y="26" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">Mỗi file input cho floorplan biết phần nào?</text>
+
+  <!-- DIE -->
+  <rect x="270" y="60" width="460" height="480" fill="#eceff1" stroke="#263238" stroke-width="3"/>
+  <text x="280" y="78" font-size="13" font-weight="bold" fill="#263238">DIE</text>
+  <!-- CORE with rows -->
+  <rect x="310" y="100" width="380" height="400" fill="url(#rows)" stroke="#1e88e5" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="684" y="116" text-anchor="end" font-size="12" font-weight="bold" fill="#1e88e5">CORE</text>
+
+  <!-- IO pins -->
+  <g fill="#1565c0">
+    <rect x="270" y="190" width="14" height="10"/><rect x="270" y="290" width="14" height="10"/><rect x="270" y="390" width="14" height="10"/>
+    <rect x="400" y="60" width="10" height="14"/><rect x="500" y="60" width="10" height="14"/><rect x="600" y="60" width="10" height="14"/>
+    <rect x="716" y="290" width="14" height="10"/>
+  </g>
+
+  <!-- Macros -->
+  <rect x="322" y="112" width="140" height="100" fill="#a1887f" stroke="#4e342e" stroke-width="2"/>
+  <text x="392" y="160" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">MACRO A</text>
+  <rect x="540" y="112" width="138" height="100" fill="#a1887f" stroke="#4e342e" stroke-width="2"/>
+  <text x="609" y="160" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">MACRO B</text>
+  <g fill="#ffca28">
+    <rect x="345" y="208" width="6" height="4"/><rect x="375" y="208" width="6" height="4"/><rect x="405" y="208" width="6" height="4"/><rect x="435" y="208" width="6" height="4"/>
+    <rect x="560" y="208" width="6" height="4"/><rect x="590" y="208" width="6" height="4"/><rect x="620" y="208" width="6" height="4"/><rect x="650" y="208" width="6" height="4"/>
+  </g>
+
+  <!-- Flylines (connectivity from netlist) -->
+  <g stroke="#8e24aa" stroke-width="1.8" stroke-dasharray="4 3" fill="none">
+    <line x1="284" y1="295" x2="378" y2="212"/>
+    <line x1="284" y1="395" x2="408" y2="212"/>
+    <line x1="438" y1="212" x2="563" y2="212"/>
+  </g>
+
+  <!-- Voltage area -->
+  <rect x="520" y="340" width="160" height="150" fill="#e8f5e9" fill-opacity="0.6" stroke="#43a047" stroke-width="2" stroke-dasharray="7 4"/>
+  <text x="600" y="410" text-anchor="middle" font-size="12" font-weight="bold" fill="#1b5e20">Voltage area</text>
+  <text x="600" y="427" text-anchor="middle" font-size="11" fill="#1b5e20">PD_LOW</text>
+
+  <!-- Critical path highlight -->
+  <path d="M730,295 C680,295 640,260 625,212" stroke="#e53935" stroke-width="2.5" fill="none"/>
+
+  <!-- LEFT callouts -->
+  <g font-size="12">
+    <rect x="15" y="60" width="225" height="62" rx="7" fill="#e0f2f1" stroke="#00897b"/>
+    <text x="27" y="81" font-weight="bold" font-size="13" fill="#004d40">DEF từ top / IO file</text>
+    <text x="27" y="99" fill="#004d40">Kích thước die + vị trí IO pin</text>
+    <text x="27" y="115" fill="#004d40">(đẩy xuống từ top-level)</text>
+
+    <rect x="15" y="240" width="225" height="62" rx="7" fill="#e3f2fd" stroke="#1e88e5"/>
+    <text x="27" y="261" font-weight="bold" font-size="13" fill="#0d47a1">Netlist</text>
+    <text x="27" y="279" fill="#0d47a1">Flyline: macro / pin nào nối nhau</text>
+    <text x="27" y="295" fill="#0d47a1">→ quyết định đặt macro gần ai</text>
+
+    <rect x="15" y="420" width="225" height="62" rx="7" fill="#f3e5f5" stroke="#8e24aa"/>
+    <text x="27" y="441" font-weight="bold" font-size="13" fill="#4a148c">.lib + TLU+ / QRC</text>
+    <text x="27" y="459" fill="#4a148c">Không hiện trên hình; dùng để</text>
+    <text x="27" y="475" fill="#4a148c">ước lượng delay khi đặt macro, pin</text>
+  </g>
+
+  <!-- RIGHT callouts -->
+  <g font-size="12">
+    <rect x="760" y="60" width="225" height="62" rx="7" fill="#efebe9" stroke="#6d4c41"/>
+    <text x="772" y="81" font-weight="bold" font-size="13" fill="#4e342e">Macro LEF / NDM frame</text>
+    <text x="772" y="99" fill="#4e342e">Kích thước macro + vị trí pin</text>
+    <text x="772" y="115" fill="#4e342e">(ô vàng) + blockage bên trong</text>
+
+    <rect x="760" y="180" width="225" height="62" rx="7" fill="#fdecea" stroke="#e53935"/>
+    <text x="772" y="201" font-weight="bold" font-size="13" fill="#b71c1c">SDC</text>
+    <text x="772" y="219" fill="#b71c1c">Path critical (đỏ): IO ↔ macro B</text>
+    <text x="772" y="235" fill="#b71c1c">→ nên đặt gần nhau</text>
+
+    <rect x="760" y="300" width="225" height="62" rx="7" fill="#efebe9" stroke="#6d4c41"/>
+    <text x="772" y="321" font-weight="bold" font-size="13" fill="#4e342e">Tech file / Tech LEF</text>
+    <text x="772" y="339" fill="#4e342e">Site, row (vạch xám), track,</text>
+    <text x="772" y="355" fill="#4e342e">pitch, hướng route của layer</text>
+
+    <rect x="760" y="420" width="225" height="62" rx="7" fill="#e8f5e9" stroke="#43a047"/>
+    <text x="772" y="441" font-weight="bold" font-size="13" fill="#1b5e20">UPF / CPF</text>
+    <text x="772" y="459" fill="#1b5e20">Power domain → voltage area</text>
+    <text x="772" y="475" fill="#1b5e20">(vùng xanh lá)</text>
+  </g>
+
+  <!-- leader lines -->
+  <g stroke="#37474f" stroke-width="1.2" fill="none" marker-end="url(#dot)">
+    <line x1="240" y1="91" x2="403" y2="66"/>
+    <line x1="240" y1="91" x2="276" y2="195"/>
+    <line x1="240" y1="271" x2="330" y2="254"/>
+    <line x1="760" y1="91" x2="678" y2="140"/>
+    <line x1="760" y1="211" x2="690" y2="270"/>
+    <line x1="760" y1="331" x2="690" y2="300"/>
+    <line x1="760" y1="451" x2="680" y2="430"/>
+  </g>
+
+  <text x="500" y="575" text-anchor="middle" font-size="13" fill="#444">Floorplan = ghép thông tin từ các file lại: <tspan font-weight="bold">die/pin</tspan> (DEF top), <tspan font-weight="bold">rows/track</tspan> (tech), <tspan font-weight="bold">macro</tspan> (LEF/NDM),</text>
+  <text x="500" y="595" text-anchor="middle" font-size="13" fill="#444"><tspan font-weight="bold">kết nối</tspan> (netlist), <tspan font-weight="bold">timing</tspan> (SDC, lib, RC), <tspan font-weight="bold">power domain</tspan> (UPF).</text>
+</svg>
