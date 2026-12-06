@@ -128,7 +128,7 @@ Slide 13.1 (Drive): IO pad **nối core logic ra thế giới bên ngoài**. Đ�
 | **Bonding pad** | Miếng kim loại lớn để hàn bond wire (wire-bond) hoặc nối bump (flip-chip) |
 | **ESD** (PMOS lên IOVDD, NMOS xuống IOVSS) | Xả dòng tĩnh điện, bảo vệ transistor nhỏ trong core |
 | **Điện trở** (PAD → PADNORES) | Hạn dòng, thêm một lớp bảo vệ |
-| **Pad logic** | Buffer vào / ra (drive mạnh để lái tải ngoài chip), level shifter (IOVDD ↔ VDD core), pull-up / pull-down |
+| **Pad logic** | Buffer vào / ra (drive mạnh để lái tải ngoài chip), level shifter (IOVDD sang VDD core), pull-up / pull-down |
 
 - **Các loại cell trên IO ring:**
   - **Signal pad**: input, output, bidirectional.
