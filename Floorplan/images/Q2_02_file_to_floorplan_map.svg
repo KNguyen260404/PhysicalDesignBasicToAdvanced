@@ -16,7 +16,7 @@
   <text x="280" y="78" font-size="13" font-weight="bold" fill="#263238">DIE</text>
   <!-- CORE with rows -->
   <rect x="310" y="100" width="380" height="400" fill="url(#rows)" stroke="#1e88e5" stroke-width="2" stroke-dasharray="8 5"/>
-  <text x="684" y="116" text-anchor="end" font-size="12" font-weight="bold" fill="#1e88e5">CORE</text>
+  <text x="316" y="494" font-size="12" font-weight="bold" fill="#1e88e5">CORE</text>
 
   <!-- IO pins -->
   <g fill="#1565c0">
