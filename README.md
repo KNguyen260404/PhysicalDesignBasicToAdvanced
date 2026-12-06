@@ -11,7 +11,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 |---|---|---|---|---|
 | [`AnhNguyen_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/AnhNguyen_VKU) | 2026-12-04 22:35 | KNguyen260404 | Add member Nguyen Quoc Anh (VKU) | 1 |
 | [`DucNgo_SVC`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/DucNgo_SVC) | 2026-12-05 09:31 | KNguyen260404 | Add member Ngo Minh Duc (SVC) | 1 |
-| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-06 22:38 | KNguyen260404 | Floorplan Q3: Die size vs Core size, core offset (with illustrations) | 17 |
+| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-06 22:39 | KNguyen260404 | Floorplan Q3: move offset labels so they do not overlap arrows | 18 |
 | [`ThangDo_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/ThangDo_VKU) | 2026-12-05 10:32 | ChiThang12 | ADD PRJ + REPORT | 2 |
 <!-- AUTO:BRANCHES:END -->
 
@@ -22,6 +22,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 
 | Giờ | Nhánh | Người commit | Nội dung | Commit |
 |---|---|---|---|---|
+| 22:39 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q3: move offset labels so they do not overlap arrows | [`5f47f05`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/5f47f05adb212d932042b2255785893b2a11ffc27b3349c2e894a5b25862a28b) |
 | 22:38 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q3: Die size vs Core size, core offset (with illustrations) | [`6f500b4`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/6f500b4d4a59fcd8cd3e2df6866de749943ec1228aa04fbacdbd58a9cc625298) |
 | 22:32 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q2: fix file name typo (Floorpan -> Floorplan) | [`9a40031`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/9a40031f2dfcd6b2e91199c2be60a64bc12b0b4ffa656e8d150eb088d80b8ae9) |
 | 22:31 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q2: move CORE label so macro B does not cover it | [`35d4c43`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/35d4c43d2c1f17c624ed348942297cffd3d662534944f2f17b08405ad5b59d3d) |
