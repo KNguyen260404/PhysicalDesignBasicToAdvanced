@@ -33,7 +33,20 @@ Floorplan là bước đầu tiên của phần implementation vật lý. Tool c
 > Theo Cadence ASK, floorplanning quyết định *vị trí, kích thước, hình dạng* của các module và *vị trí đặt hard macro*. Tùy design, nó còn gồm tạo row, đặt IO pad/pin, bump (flip-chip), bus planning và power planning.
 > Trong flow công ty (và repo này), **power planning được tách thành bước PG riêng** ngay sau Floorplan. Xem [INIT/Q3](../INIT/Q3_PG_Power_Ground_FC_Innovus.md).
 
-### Hình 2 — Một floorplan sau khi làm xong
+### Hình 2a — Sau INIT, trước Floorplan
+
+![Layout after INIT](images/Q1_00_after_init.svg)
+
+Cách đọc hình:
+
+- Sau INIT, design mới có **die** và **core** (lấy từ DEF của top đẩy xuống). **Core còn trống.**
+- Các **macro chưa có vị trí** (unplaced). Tool xếp tạm chúng thành một cột đều nhau **bên trái, ngoài die**.
+- Chưa có halo, blockage, bound. Std cell cũng chưa được đặt.
+  - Hình chỉ vẽ die, core và macro cho dễ nhìn. Nếu DEF của top có sẵn IO pin thì pin đã nằm trên cạnh die từ lúc này.
+- Việc của bước Floorplan là **đưa macro vào trong core**, đặt đúng chỗ, rồi tạo halo, blockage, bound... để ra kết quả như Hình 2b.
+  - Đây cũng là lý do phải check **"không còn macro nào nằm ngoài core"** sau khi làm floorplan.
+
+### Hình 2b — Một floorplan sau khi làm xong
 
 ![Floorplan layout](images/Q1_02_floorplan_layout.svg)
 
