@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="1000" height="500" fill="#ffffff"/>
+  <text x="500" y="26" text-anchor="middle" font-size="19" font-weight="bold" fill="#222">Vì sao chiều cao std cell phải là bội số của row?</text>
+
+  <!-- ===== (a) correct ===== -->
+  <text x="260" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#2e7d32">(a) Đúng: rows lật xen kẽ N / FS, dùng chung rail</text>
+  <!-- row labels -->
+  <g font-size="12" fill="#37474f" text-anchor="end">
+    <text x="88" y="120">Row 4 · FS</text>
+    <text x="88" y="190">Row 3 · N</text>
+    <text x="88" y="260">Row 2 · FS</text>
+    <text x="88" y="330">Row 1 · N</text>
+  </g>
+  <!-- cells -->
+  <g stroke="#6a1b9a" stroke-width="1.5">
+    <rect x="100" y="84" width="60" height="62" fill="#e1bee7"/><rect x="160" y="84" width="90" height="62" fill="#ce93d8"/><rect x="290" y="84" width="70" height="62" fill="#e1bee7"/>
+    <rect x="100" y="154" width="80" height="62" fill="#ce93d8"/><rect x="220" y="154" width="60" height="62" fill="#e1bee7"/>
+    <rect x="100" y="224" width="50" height="62" fill="#e1bee7"/><rect x="150" y="224" width="70" height="62" fill="#ce93d8"/>
+    <rect x="100" y="294" width="90" height="62" fill="#ce93d8"/><rect x="200" y="294" width="60" height="62" fill="#e1bee7"/><rect x="300" y="294" width="80" height="62" fill="#ce93d8"/>
+    <!-- double height cell spanning row 2 and row 3 -->
+    <rect x="300" y="154" width="110" height="132" fill="#ab47bc"/>
+  </g>
+  <text x="355" y="216" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">Double-height</text>
+  <text x="355" y="232" text-anchor="middle" font-size="11" fill="#ffffff">(2 row, vd buffer lớn)</text>
+  <!-- rails -->
+  <g>
+    <rect x="96" y="78" width="330" height="6" fill="#1e88e5"/>
+    <rect x="96" y="147" width="330" height="7" fill="#e53935"/>
+    <rect x="96" y="217" width="330" height="7" fill="#1e88e5"/>
+    <rect x="96" y="287" width="330" height="7" fill="#e53935"/>
+    <rect x="96" y="356" width="330" height="6" fill="#1e88e5"/>
+  </g>
+  <g font-size="11" font-weight="bold">
+    <text x="432" y="85" fill="#1e88e5">VSS</text>
+    <text x="432" y="155" fill="#e53935">VDD (chung row 3–4)</text>
+    <text x="432" y="225" fill="#1e88e5">VSS (chung row 2–3)</text>
+    <text x="432" y="295" fill="#e53935">VDD (chung row 1–2)</text>
+    <text x="432" y="363" fill="#1e88e5">VSS</text>
+  </g>
+  <g font-size="12" fill="#37474f">
+    <text x="60" y="392">• Cell cao đúng 1 row (hoặc 2, 3... row) → rail của cell</text>
+    <text x="72" y="409">trùng rail của row, nối liền với cell bên cạnh.</text>
+    <text x="60" y="429">• Row lật FS → 2 row kề nhau dùng chung 1 rail</text>
+    <text x="72" y="446">(và chung N-well / P-well) → tiết kiệm diện tích.</text>
+  </g>
+
+  <!-- ===== (b) wrong ===== -->
+  <line x1="545" y1="50" x2="545" y2="470" stroke="#e0e0e0" stroke-width="2"/>
+  <text x="775" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#c62828">(b) Sai: cell cao 1.5 row</text>
+  <g font-size="12" fill="#37474f" text-anchor="end">
+    <text x="618" y="190">Row 2 · FS</text>
+    <text x="618" y="260">Row 1 · N</text>
+  </g>
+  <g stroke="#6a1b9a" stroke-width="1.5">
+    <rect x="630" y="224" width="70" height="62" fill="#ce93d8"/>
+    <rect x="630" y="154" width="70" height="62" fill="#e1bee7"/>
+  </g>
+  <!-- bad cell -->
+  <rect x="720" y="189" width="110" height="97" fill="#ffcdd2" stroke="#c62828" stroke-width="2.5" stroke-dasharray="6 3"/>
+  <rect x="720" y="183" width="110" height="6" fill="#e57373"/>
+  <text x="775" y="230" text-anchor="middle" font-size="12" font-weight="bold" fill="#c62828">cell 1.5 row</text>
+  <line x1="740" y1="245" x2="810" y2="275" stroke="#c62828" stroke-width="3"/>
+  <line x1="810" y1="245" x2="740" y2="275" stroke="#c62828" stroke-width="3"/>
+  <!-- rails -->
+  <rect x="626" y="147" width="300" height="7" fill="#1e88e5"/>
+  <rect x="626" y="217" width="300" height="7" fill="#e53935"/>
+  <rect x="626" y="287" width="300" height="7" fill="#1e88e5"/>
+  <text x="840" y="181" font-size="11" fill="#c62828">rail của cell</text>
+  <text x="840" y="195" font-size="11" fill="#c62828">lệch rail row</text>
+  <text x="840" y="160" font-size="11" fill="#9e9e9e">nửa row trên:</text>
+  <text x="840" y="174" font-size="11" fill="#9e9e9e">không đặt gì được</text>
+  <g font-size="12" fill="#37474f">
+    <text x="575" y="330">• Rail VDD / VSS của cell không nằm trên rail của row</text>
+    <text x="587" y="347">→ hở nguồn hoặc chập VDD–VSS.</text>
+    <text x="575" y="369">• Không abut được với cell bên cạnh (well, rail đứt).</text>
+    <text x="575" y="391">• Nửa row còn lại bị bỏ phí, tool không legalize được.</text>
+    <text x="575" y="419" font-weight="bold" fill="#c62828">→ Vì vậy thư viện std cell luôn thiết kế cell cao</text>
+    <text x="587" y="436" font-weight="bold" fill="#c62828">đúng 1 row (single-height) hoặc N row (multi-height).</text>
+  </g>
+</svg>

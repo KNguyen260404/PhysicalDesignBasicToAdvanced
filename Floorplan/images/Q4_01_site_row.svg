@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d84315"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="470" fill="#ffffff"/>
+  <text x="500" y="26" text-anchor="middle" font-size="19" font-weight="bold" fill="#222">Site và Row</text>
+
+  <!-- left: core with rows -->
+  <text x="170" y="60" text-anchor="middle" font-size="14" font-weight="bold" fill="#37474f">Core được chia thành rows</text>
+  <rect x="40" y="70" width="260" height="300" fill="#ffffff" stroke="#1e88e5" stroke-width="2" stroke-dasharray="8 5"/>
+  <g stroke="#cfd8dc" stroke-width="1">
+    <line x1="40" y1="90" x2="300" y2="90"/><line x1="40" y1="110" x2="300" y2="110"/><line x1="40" y1="130" x2="300" y2="130"/>
+    <line x1="40" y1="150" x2="300" y2="150"/><line x1="40" y1="170" x2="300" y2="170"/><line x1="40" y1="190" x2="300" y2="190"/>
+    <line x1="40" y1="210" x2="300" y2="210"/><line x1="40" y1="230" x2="300" y2="230"/><line x1="40" y1="250" x2="300" y2="250"/>
+    <line x1="40" y1="270" x2="300" y2="270"/><line x1="40" y1="290" x2="300" y2="290"/><line x1="40" y1="310" x2="300" y2="310"/>
+    <line x1="40" y1="330" x2="300" y2="330"/><line x1="40" y1="350" x2="300" y2="350"/>
+  </g>
+  <rect x="40" y="190" width="260" height="20" fill="#ffe0b2" stroke="#e65100" stroke-width="2"/>
+  <text x="170" y="204" text-anchor="middle" font-size="11" font-weight="bold" fill="#bf360c">1 row</text>
+  <text x="170" y="392" text-anchor="middle" font-size="12" fill="#37474f">Row height = site height</text>
+  <text x="170" y="410" text-anchor="middle" font-size="12" fill="#37474f">Row width = N × site width</text>
+
+  <!-- zoom lines -->
+  <line x1="300" y1="190" x2="380" y2="110" stroke="#e65100" stroke-dasharray="4 3"/>
+  <line x1="300" y1="210" x2="380" y2="210" stroke="#e65100" stroke-dasharray="4 3"/>
+
+  <!-- right top: empty row with sites -->
+  <text x="660" y="60" text-anchor="middle" font-size="14" font-weight="bold" fill="#37474f">Phóng to 1 row: chuỗi các site</text>
+  <rect x="380" y="110" width="560" height="100" fill="#fff8e1" stroke="#e65100" stroke-width="2"/>
+  <g stroke="#ffb74d" stroke-width="1" stroke-dasharray="3 3">
+    <line x1="420" y1="110" x2="420" y2="210"/><line x1="460" y1="110" x2="460" y2="210"/><line x1="500" y1="110" x2="500" y2="210"/>
+    <line x1="540" y1="110" x2="540" y2="210"/><line x1="580" y1="110" x2="580" y2="210"/><line x1="620" y1="110" x2="620" y2="210"/>
+    <line x1="660" y1="110" x2="660" y2="210"/><line x1="700" y1="110" x2="700" y2="210"/><line x1="740" y1="110" x2="740" y2="210"/>
+    <line x1="780" y1="110" x2="780" y2="210"/><line x1="820" y1="110" x2="820" y2="210"/><line x1="860" y1="110" x2="860" y2="210"/>
+    <line x1="900" y1="110" x2="900" y2="210"/>
+  </g>
+  <rect x="460" y="110" width="40" height="100" fill="#ffcc80" stroke="#e65100" stroke-width="2"/>
+  <text x="480" y="165" text-anchor="middle" font-size="12" font-weight="bold" fill="#bf360c">site</text>
+  <!-- site dimension arrows -->
+  <line x1="462" y1="96" x2="498" y2="96" stroke="#d84315" stroke-width="1.5" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="480" y="88" text-anchor="middle" font-size="11" fill="#d84315">site width</text>
+  <line x1="370" y1="112" x2="370" y2="208" stroke="#d84315" stroke-width="1.5" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="364" y="150" text-anchor="end" font-size="11" fill="#d84315">site /</text>
+  <text x="364" y="164" text-anchor="end" font-size="11" fill="#d84315">row</text>
+  <text x="364" y="178" text-anchor="end" font-size="11" fill="#d84315">height</text>
+
+  <!-- right bottom: same row with cells -->
+  <text x="660" y="250" text-anchor="middle" font-size="14" font-weight="bold" fill="#37474f">Sau placement: cell chiếm số nguyên site</text>
+  <rect x="380" y="262" width="560" height="6" fill="#e53935"/>
+  <rect x="380" y="362" width="560" height="6" fill="#1e88e5"/>
+  <text x="946" y="269" font-size="11" font-weight="bold" fill="#e53935">VDD</text>
+  <text x="946" y="369" font-size="11" font-weight="bold" fill="#1e88e5">VSS</text>
+  <g stroke="#ffb74d" stroke-width="1" stroke-dasharray="3 3">
+    <line x1="420" y1="268" x2="420" y2="362"/><line x1="460" y1="268" x2="460" y2="362"/><line x1="500" y1="268" x2="500" y2="362"/>
+    <line x1="540" y1="268" x2="540" y2="362"/><line x1="580" y1="268" x2="580" y2="362"/><line x1="620" y1="268" x2="620" y2="362"/>
+    <line x1="660" y1="268" x2="660" y2="362"/><line x1="700" y1="268" x2="700" y2="362"/><line x1="740" y1="268" x2="740" y2="362"/>
+    <line x1="780" y1="268" x2="780" y2="362"/><line x1="820" y1="268" x2="820" y2="362"/><line x1="860" y1="268" x2="860" y2="362"/>
+    <line x1="900" y1="268" x2="900" y2="362"/>
+  </g>
+  <g stroke="#6a1b9a" stroke-width="2">
+    <rect x="380" y="268" width="80" height="94" fill="#e1bee7"/>
+    <rect x="460" y="268" width="120" height="94" fill="#ce93d8"/>
+    <rect x="620" y="268" width="320" height="94" fill="#ba68c8"/>
+  </g>
+  <g font-size="13" font-weight="bold" fill="#4a148c" text-anchor="middle">
+    <text x="420" y="312">INV</text><text x="420" y="330" font-size="11" font-weight="normal">2 site</text>
+    <text x="520" y="312">NAND2</text><text x="520" y="330" font-size="11" font-weight="normal">3 site</text>
+    <text x="780" y="312" fill="#ffffff">DFF</text><text x="780" y="330" font-size="11" font-weight="normal" fill="#ffffff">8 site</text>
+  </g>
+  <text x="600" y="320" text-anchor="middle" font-size="10" fill="#9e9e9e">trống</text>
+  <text x="660" y="395" text-anchor="middle" font-size="12" fill="#37474f">Cell width = số nguyên lần site width · Cell height = row height (hoặc N lần)</text>
+  <text x="660" y="413" text-anchor="middle" font-size="12" fill="#37474f">Rail VDD / VSS của cell chạy dọc mép trên / dưới của row</text>
+  <text x="500" y="455" text-anchor="middle" font-size="12" fill="#607d8b">Site định nghĩa trong tech LEF (SITE ... SIZE w BY h) hoặc tech file .tf (Tile). Row được tạo khi làm floorplan.</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d84315"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="500" fill="#ffffff"/>
+  <text x="500" y="26" text-anchor="middle" font-size="19" font-weight="bold" fill="#222">Routing track và Pitch</text>
+
+  <!-- routing area -->
+  <rect x="80" y="60" width="480" height="380" fill="#fafafa" stroke="#90a4ae"/>
+  <!-- M3 horizontal tracks: offset 20, pitch 40 -> y = 420,380,...,80 -->
+  <g stroke="#43a047" stroke-width="1" stroke-dasharray="6 4">
+    <line x1="80" y1="420" x2="560" y2="420"/><line x1="80" y1="380" x2="560" y2="380"/><line x1="80" y1="340" x2="560" y2="340"/>
+    <line x1="80" y1="300" x2="560" y2="300"/><line x1="80" y1="260" x2="560" y2="260"/><line x1="80" y1="220" x2="560" y2="220"/>
+    <line x1="80" y1="180" x2="560" y2="180"/><line x1="80" y1="140" x2="560" y2="140"/><line x1="80" y1="100" x2="560" y2="100"/>
+  </g>
+  <!-- M2 vertical tracks: offset 25, pitch 50 -> x = 105..555 -->
+  <g stroke="#ef6c00" stroke-width="1" stroke-dasharray="6 4">
+    <line x1="105" y1="60" x2="105" y2="440"/><line x1="155" y1="60" x2="155" y2="440"/><line x1="205" y1="60" x2="205" y2="440"/>
+    <line x1="255" y1="60" x2="255" y2="440"/><line x1="305" y1="60" x2="305" y2="440"/><line x1="355" y1="60" x2="355" y2="440"/>
+    <line x1="405" y1="60" x2="405" y2="440"/><line x1="455" y1="60" x2="455" y2="440"/><line x1="505" y1="60" x2="505" y2="440"/>
+    <line x1="555" y1="60" x2="555" y2="440"/>
+  </g>
+  <!-- wires on tracks -->
+  <g fill="#ffb74d" fill-opacity="0.9" stroke="#ef6c00">
+    <rect x="149" y="90" width="12" height="260"/>
+    <rect x="199" y="90" width="12" height="260"/>
+    <rect x="399" y="170" width="12" height="260"/>
+  </g>
+  <g fill="#81c784" fill-opacity="0.9" stroke="#2e7d32">
+    <rect x="140" y="214" width="280" height="12"/>
+    <rect x="190" y="334" width="230" height="12"/>
+  </g>
+  <!-- vias -->
+  <g fill="#212121">
+    <rect x="151" y="216" width="8" height="8"/><rect x="401" y="216" width="8" height="8"/>
+    <rect x="201" y="336" width="8" height="8"/><rect x="401" y="336" width="8" height="8"/>
+  </g>
+
+  <!-- pitch annotation (vertical tracks 155 -> 205) -->
+  <line x1="155" y1="76" x2="205" y2="76" stroke="#d84315" stroke-width="2" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="180" y="70" text-anchor="middle" font-size="12" font-weight="bold" fill="#d84315">pitch</text>
+  <!-- width / spacing (between wires at x 149-161 and 199-211) at y=360 -->
+  <line x1="149" y1="366" x2="161" y2="366" stroke="#5d4037" stroke-width="1.5"/>
+  <text x="155" y="382" text-anchor="middle" font-size="10" fill="#5d4037">width</text>
+  <line x1="163" y1="366" x2="197" y2="366" stroke="#1565c0" stroke-width="1.5" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="180" y="396" text-anchor="middle" font-size="10" fill="#1565c0">spacing</text>
+  <!-- offset annotation for horizontal track from bottom edge -->
+  <line x1="530" y1="438" x2="530" y2="422" stroke="#d84315" stroke-width="1.5" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="525" y="433" text-anchor="end" font-size="10" fill="#d84315">offset</text>
+  <!-- pitch on horizontal layer -->
+  <line x1="580" y1="260" x2="580" y2="300" stroke="#d84315" stroke-width="2" marker-start="url(#k)" marker-end="url(#k)"/>
+  <text x="586" y="284" font-size="12" font-weight="bold" fill="#d84315">pitch</text>
+
+  <text x="320" y="462" text-anchor="middle" font-size="12" fill="#37474f">Nét đứt cam = track M2 (dọc) · nét đứt xanh = track M3 (ngang) · ô đen = via</text>
+
+  <!-- legend / explanation -->
+  <g font-size="13" fill="#222">
+    <text x="640" y="80" font-size="15" font-weight="bold">Đọc hình</text>
+    <text x="640" y="108"><tspan font-weight="bold">Track:</tspan> đường lưới ảo trên mỗi layer.</text>
+    <text x="652" y="126" font-size="12" fill="#607d8b">Router đặt tâm dây lên track.</text>
+    <text x="640" y="154"><tspan font-weight="bold">Hướng ưu tiên:</tspan> mỗi layer 1 hướng,</text>
+    <text x="652" y="172" font-size="12" fill="#607d8b">xen kẽ: M2 dọc, M3 ngang, M4 dọc...</text>
+    <text x="640" y="200"><tspan font-weight="bold">Pitch:</tspan> khoảng cách tâm-tới-tâm</text>
+    <text x="652" y="218" font-size="12" fill="#607d8b">giữa 2 track liền nhau.</text>
+    <text x="652" y="236" font-size="12" fill="#607d8b">pitch ≥ min width + min spacing</text>
+    <text x="640" y="264"><tspan font-weight="bold">Width / Spacing:</tspan> bề rộng dây /</text>
+    <text x="652" y="282" font-size="12" fill="#607d8b">khoảng hở mép-tới-mép (rule DRC).</text>
+    <text x="640" y="310"><tspan font-weight="bold">Offset:</tspan> vị trí track đầu tiên</text>
+    <text x="652" y="328" font-size="12" fill="#607d8b">so với gốc toạ độ.</text>
+    <text x="640" y="360" font-size="13" font-weight="bold" fill="#1b5e20">Pitch nhỏ → nhiều track → nhiều</text>
+    <text x="640" y="378" font-size="13" font-weight="bold" fill="#1b5e20">tài nguyên route hơn.</text>
+    <text x="640" y="410" font-size="12" fill="#607d8b">Lấy từ tech LEF: LAYER ... DIRECTION,</text>
+    <text x="640" y="427" font-size="12" fill="#607d8b">PITCH, OFFSET, WIDTH, SPACING</text>
+    <text x="640" y="444" font-size="12" fill="#607d8b">hoặc .tf: Layer { pitch, defaultWidth,</text>
+    <text x="640" y="461" font-size="12" fill="#607d8b">minSpacing, preferredDirection }</text>
+  </g>
+</svg>
