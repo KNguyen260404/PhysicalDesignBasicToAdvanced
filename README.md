@@ -11,7 +11,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 |---|---|---|---|---|
 | [`AnhNguyen_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/AnhNguyen_VKU) | 2026-12-04 22:35 | KNguyen260404 | Add member Nguyen Quoc Anh (VKU) | 1 |
 | [`DucNgo_SVC`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/DucNgo_SVC) | 2026-12-05 09:31 | KNguyen260404 | Add member Ngo Minh Duc (SVC) | 1 |
-| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-06 22:56 | KNguyen260404 | Floorplan Q6: Aspect ratio (with illustrations) | 23 |
+| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-06 23:06 | KNguyen260404 | Floorplan Q7: standard cell vs hard macro vs soft macro vs IO pad | 24 |
 | [`ThangDo_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/ThangDo_VKU) | 2026-12-05 10:32 | ChiThang12 | ADD PRJ + REPORT | 2 |
 <!-- AUTO:BRANCHES:END -->
 
@@ -22,6 +22,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 
 | Giờ | Nhánh | Người commit | Nội dung | Commit |
 |---|---|---|---|---|
+| 23:06 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q7: standard cell vs hard macro vs soft macro vs IO pad | [`7db8a2a`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/7db8a2af5b70a95859dfe1bdb05711926db2e03624169e4d5f586d986b0d2682) |
 | 22:56 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q6: Aspect ratio (with illustrations) | [`018d355`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/018d3555fb217bb6c39ee91d587f9ecdcf24774d5a43182fc6e42df0a53da074) |
 | 22:52 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q5: make blockage and >85% labels readable | [`a47993a`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/a47993af64b06a2d8a31b9dbb4e9318829d59288f5083eac276f8b7b2b69fbcc) |
 | 22:52 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q5: Utilization (with illustrations) | [`3187ebc`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/3187ebc4fa3aefb54d7ec351ef8f939ee61a3e6e99c298f59faa962122334f49) |
