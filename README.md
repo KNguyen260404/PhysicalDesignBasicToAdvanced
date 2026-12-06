@@ -11,7 +11,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 |---|---|---|---|---|
 | [`AnhNguyen_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/AnhNguyen_VKU) | 2026-12-04 22:35 | KNguyen260404 | Add member Nguyen Quoc Anh (VKU) | 1 |
 | [`DucNgo_SVC`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/DucNgo_SVC) | 2026-12-05 09:31 | KNguyen260404 | Add member Ngo Minh Duc (SVC) | 1 |
-| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-06 22:31 | KNguyen260404 | Floorplan Q2: move CORE label so macro B does not cover it | 15 |
+| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-06 22:32 | KNguyen260404 | Floorplan Q2: fix file name typo (Floorpan -> Floorplan) | 16 |
 | [`ThangDo_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/ThangDo_VKU) | 2026-12-05 10:32 | ChiThang12 | ADD PRJ + REPORT | 2 |
 <!-- AUTO:BRANCHES:END -->
 
@@ -22,6 +22,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 
 | Giờ | Nhánh | Người commit | Nội dung | Commit |
 |---|---|---|---|---|
+| 22:32 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q2: fix file name typo (Floorpan -> Floorplan) | [`9a40031`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/9a40031f2dfcd6b2e91199c2be60a64bc12b0b4ffa656e8d150eb088d80b8ae9) |
 | 22:31 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q2: move CORE label so macro B does not cover it | [`35d4c43`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/35d4c43d2c1f17c624ed348942297cffd3d662534944f2f17b08405ad5b59d3d) |
 | 22:30 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q2: Input and Output of Floorplan (with illustrations) | [`2ea110b`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/2ea110be4bb463169e1863e95db0357caad8ad31548a6972ca48773f994c5e20) |
 | 22:04 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q1: add post-INIT layout figure (before floorplan) | [`bbfbed6`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/bbfbed6d1ae1f4c10434030b2ced6e8b0cb8abb33eafba83dcdd7f22342f63b1) |
