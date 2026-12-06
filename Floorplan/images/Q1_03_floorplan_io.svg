@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="330" fill="#ffffff"/>
+  <text x="500" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">Input và Output của bước Floorplan</text>
+
+  <!-- Inputs -->
+  <rect x="20" y="50" width="330" height="260" rx="10" fill="#e3f2fd" stroke="#1e88e5"/>
+  <text x="185" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#0d47a1">INPUT (sau INIT)</text>
+  <g font-size="13" fill="#1a237e">
+    <text x="38" y="106">• Netlist đã link (.v)</text>
+    <text x="38" y="132">• Tech file / NDM / LEF (site, layer, track)</text>
+    <text x="38" y="158">• Timing lib (.db / .lib), SDC</text>
+    <text x="38" y="184">• UPF (design nhiều power domain)</text>
+    <text x="38" y="210">• DEF / floorplan từ top (die, pin)</text>
+    <text x="38" y="236">• Ràng buộc: utilization, aspect ratio</text>
+    <text x="38" y="262">• Rule: tCIC, macro guideline</text>
+    <text x="38" y="288">• Data macro: kích thước, vị trí pin</text>
+  </g>
+
+  <!-- Floorplan box -->
+  <rect x="400" y="110" width="200" height="140" rx="12" fill="#ffe0b2" stroke="#e65100" stroke-width="3"/>
+  <text x="500" y="150" text-anchor="middle" font-size="17" font-weight="bold" fill="#bf360c">FLOORPLAN</text>
+  <g font-size="12" fill="#bf360c" text-anchor="middle">
+    <text x="500" y="176">die/core + rows</text>
+    <text x="500" y="194">pin + macro</text>
+    <text x="500" y="212">halo + blockage + bound</text>
+    <text x="500" y="230">check rule</text>
+  </g>
+
+  <!-- Outputs -->
+  <rect x="650" y="50" width="330" height="260" rx="10" fill="#e8f5e9" stroke="#43a047"/>
+  <text x="815" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#1b5e20">OUTPUT (đưa sang PG)</text>
+  <g font-size="13" fill="#1b5e20">
+    <text x="668" y="106">• Die / core boundary, rows, tracks</text>
+    <text x="668" y="132">• IO pin đã đặt</text>
+    <text x="668" y="158">• Macro đã đặt + fixed</text>
+    <text x="668" y="184">• Halo, placement / route blockage</text>
+    <text x="668" y="210">• Bound, voltage area</text>
+    <text x="668" y="236">• Report check floorplan sạch lỗi</text>
+    <text x="668" y="262">• DEF / floorplan script (.tcl / .fp)</text>
+    <text x="668" y="288">• Database đã lưu (block / .enc)</text>
+  </g>
+
+  <g stroke="#555" stroke-width="2.5" marker-end="url(#arr)">
+    <line x1="352" y1="180" x2="396" y2="180"/>
+    <line x1="602" y1="180" x2="646" y2="180"/>
+  </g>
+</svg>

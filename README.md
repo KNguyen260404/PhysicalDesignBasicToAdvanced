@@ -11,7 +11,7 @@ Ghi chú Physical Design từ cơ bản đến nâng cao, tập trung vào tool 
 | 3 | [Synthesis](Synthesis/README_SYNTHESIS.md) | RTL → gate-level netlist |
 | 4 | [LowPower](LowPower/README_LOWPOWER.md) | UPF, power domain, isolation, level shifter |
 | 5 | [INIT](INIT/) | Đọc data vào tool (lib, netlist, SDC, UPF, DEF) và check lỗi khi đọc. |
-| 6 | [Floorplan](Floorplan/README_FLOORPLAN.md) | Die/core, macro, pin, blockage |
+| 6 | [Floorplan](Floorplan/) | Die/core, macro, pin, blockage — [Q1: Floorplan là gì?](Floorplan/Q1_What_is_Floorplan.md) |
 | 7 | [PowerPlan](PowerPlan/README_POWERPLAN.md) | Ring, mesh, rail, PG connectivity |
 | 8 | [Placement](Placement/README_PLACEMENT.md) | Đặt cell, tối ưu timing / congestion |
 | 9 | [CTS](CTS/README_CTS.md) | Clock tree, skew, latency, manual CTS |
