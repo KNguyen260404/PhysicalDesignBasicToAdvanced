@@ -11,7 +11,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 |---|---|---|---|---|
 | [`AnhNguyen_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/AnhNguyen_VKU) | 2026-12-04 22:35 | KNguyen260404 | Add member Nguyen Quoc Anh (VKU) | 1 |
 | [`DucNgo_SVC`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/DucNgo_SVC) | 2026-12-05 09:31 | KNguyen260404 | Add member Ngo Minh Duc (SVC) | 1 |
-| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-06 22:46 | KNguyen260404 | Floorplan Q4: fix overlapping labels in row/cell height figure | 20 |
+| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-06 22:52 | KNguyen260404 | Floorplan Q5: Utilization (with illustrations) | 21 |
 | [`ThangDo_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/ThangDo_VKU) | 2026-12-05 10:32 | ChiThang12 | ADD PRJ + REPORT | 2 |
 <!-- AUTO:BRANCHES:END -->
 
@@ -22,6 +22,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 
 | Giờ | Nhánh | Người commit | Nội dung | Commit |
 |---|---|---|---|---|
+| 22:52 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q5: Utilization (with illustrations) | [`3187ebc`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/3187ebc4fa3aefb54d7ec351ef8f939ee61a3e6e99c298f59faa962122334f49) |
 | 22:46 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q4: fix overlapping labels in row/cell height figure | [`3d7b2d1`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/3d7b2d1d139537b6d72bb05497881b77bbc3cdf29e35dcf685e6860322081be9) |
 | 22:45 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q4: Site, Row, Routing track, Pitch (with illustrations) | [`b9919c9`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/b9919c9c6d22052eb2ec69735fe4174a624db7a847733f13b04f9d44276c3203) |
 | 22:39 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q3: move offset labels so they do not overlap arrows | [`5f47f05`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/5f47f05adb212d932042b2255785893b2a11ffc27b3349c2e894a5b25862a28b) |
