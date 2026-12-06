@@ -11,7 +11,7 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 |---|---|---|---|---|
 | [`AnhNguyen_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/AnhNguyen_VKU) | 2026-12-04 22:35 | KNguyen260404 | Add member Nguyen Quoc Anh (VKU) | 1 |
 | [`DucNgo_SVC`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/DucNgo_SVC) | 2026-12-05 09:31 | KNguyen260404 | Add member Ngo Minh Duc (SVC) | 1 |
-| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-05 23:48 | KNguyen260404 | Add Floorplan/README_FLOORPLAN_QUESTIONS.md: 30 floorplan study questions | 11 |
+| [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | 2026-12-06 21:54 | KNguyen260404 | Floorplan Q1: What is Floorplan (with illustrations) | 12 |
 | [`ThangDo_VKU`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/ThangDo_VKU) | 2026-12-05 10:32 | ChiThang12 | ADD PRJ + REPORT | 2 |
 <!-- AUTO:BRANCHES:END -->
 
@@ -20,7 +20,9 @@ Mỗi thành viên làm việc trên **nhánh riêng**. Nhánh `main` chỉ dùn
 <!-- AUTO:LOG:START -->
 ### 2026-12-06 (Hôm nay)
 
-_Hôm nay chưa có ai push._
+| Giờ | Nhánh | Người commit | Nội dung | Commit |
+|---|---|---|---|---|
+| 21:54 | [`NguyenVo_QG`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/tree/NguyenVo_QG) | KNguyen260404 | Floorplan Q1: What is Floorplan (with illustrations) | [`eb979b6`](https://github.com/KNguyen260404/PhysicalDesignBasicToAdvanced/commit/eb979b6f7e201cf285c13a8ebbb6bb47a36819f9d75bd9cd02086fe4175cd4b0) |
 
 ### 2026-12-05
 
